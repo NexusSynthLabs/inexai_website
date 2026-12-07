@@ -1,5 +1,5 @@
 /* =========================================================
-   MERIDIAN · Site styles
+   INEXAI · Site styles
    Pure CSS: no web fonts, no CDN, no external dependencies
    ========================================================= */
 
@@ -666,7 +666,8 @@ body.menu-open { overflow: hidden; }
 .contact__copy .lead { margin-top: 22px; }
 .contact__list { margin-top: 40px; border-top: 1px solid var(--line); }
 .contact__list li { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; }
-.contact__list li span:first-child { color: var(--text-3); }
+.contact__list li span:first-child { flex-shrink: 0; color: var(--text-3); }
+.contact__list li > :last-child { text-align: right; }
 .contact__list a { transition: color .25s; }
 .contact__list a:hover { color: var(--gold-hi); }
 

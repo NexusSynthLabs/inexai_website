@@ -61,7 +61,7 @@ function ArchitectureDiagram() {
       <rect className="ring" x="146" y="226" width="180" height="64" rx="16" />
       <rect className="node node--core" x="146" y="226" width="180" height="64" rx="16" />
       <text className="t-core" x="236" y="255" textAnchor="middle">Agent runtime</text>
-      <text className="t-sub" x="236" y="275" textAnchor="middle">MERIDIAN RUNTIME</text>
+      <text className="t-sub" x="236" y="275" textAnchor="middle">INEXAI RUNTIME</text>
 
       <rect className="node" x="44" y="336" width="120" height="50" rx="12" />
       <text x="104" y="358" textAnchor="middle">Weights</text>

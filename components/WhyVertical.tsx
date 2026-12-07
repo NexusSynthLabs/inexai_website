@@ -27,14 +27,14 @@ export default function WhyVertical() {
         <Reveal
           className="compare"
           role="table"
-          aria-label="Capability comparison: general-purpose LLMs versus Meridian quant agents"
+          aria-label="Capability comparison: general-purpose LLMs versus INEXAI quant agents"
         >
           <div className="compare__row compare__head" role="row">
             <div role="columnheader">Capability</div>
             <div role="columnheader">General-purpose LLM</div>
             <div role="columnheader" className="is-ours">
               <Icon name="logo" className="brand-mini" />
-              Meridian Agent
+              INEXAI Agent
             </div>
           </div>
           {COMPARE.map((r) => (
@@ -47,7 +47,7 @@ export default function WhyVertical() {
                 <Icon name="i-x" />
                 <span>{r.gen}</span>
               </div>
-              <div role="cell" className="compare__ours is-ours" data-label="Meridian Agent">
+              <div role="cell" className="compare__ours is-ours" data-label="INEXAI Agent">
                 <Icon name="i-check" />
                 <span>{r.ours}</span>
               </div>

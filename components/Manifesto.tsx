@@ -63,7 +63,7 @@ export default function Manifesto() {
             return seg.em ? <em key={si}>{chars}</em> : <Fragment key={si}>{chars}</Fragment>;
           })}
         </p>
-        <p className="manifesto__sign">— Meridian, Research Principle</p>
+        <p className="manifesto__sign">— INEXAI, Research Principle</p>
       </div>
     </section>
   );

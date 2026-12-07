@@ -9,7 +9,7 @@ type Tip = { value: number; series: string; cat: string; color: string; x: numbe
 
 const lowerFirst = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
 
-/** MERIDIAN-Bench grouped bars with a hover/focus tooltip and a table view. */
+/** INEXAI-Bench grouped bars with a hover/focus tooltip and a table view. */
 export default function BenchChart() {
   const [ref, shown] = useReveal<HTMLElement>();
   const tipRef = useRef<HTMLDivElement>(null);
@@ -59,7 +59,7 @@ export default function BenchChart() {
     <figure ref={ref} className={`chart-card reveal${shown ? ' is-in' : ''}`}>
       <figcaption className="chart-card__head">
         <div>
-          <h3>MERIDIAN-Bench results by task</h3>
+          <h3>INEXAI-Bench results by task</h3>
           <p>Score in %, higher is better</p>
         </div>
         <div className="legend">

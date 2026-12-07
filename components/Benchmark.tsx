@@ -14,7 +14,7 @@ export default function Benchmark() {
             <span className="ln">On real quant tasks,</span> <span className="ln">well ahead of general LLMs</span>
           </h2>
           <p className="lead">
-            We built MERIDIAN-Bench, an evaluation suite for quant agents spanning equities, futures and digital assets. It
+            We built INEXAI-Bench, an evaluation suite for quant agents spanning equities, futures and digital assets. It
             tests research, coding, execution and risk one task at a time, and every task is graded automatically in an
             isolated backtest sandbox.
           </p>

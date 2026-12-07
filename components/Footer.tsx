@@ -36,7 +36,7 @@ export default function Footer() {
         </p>
         <div className="footer-bottom">
           <span>
-            © <CurrentYear /> {BRAND.name}. All rights reserved.
+            © <CurrentYear /> {BRAND.company} All rights reserved.
           </span>
           <span className="footer-links">
             <a href="#">Privacy Policy</a>
