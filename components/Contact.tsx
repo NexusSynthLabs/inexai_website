@@ -18,7 +18,6 @@ export default function Contact() {
             Leave your details and our solutions team will be in touch within one business day to arrange a demo built
             around your real workflows.
           </p>
-          {/* Placeholder contact details: replace before launch (lib/content.ts) */}
           <ul className="contact__list">
             {CONTACTS.map((c) => (
               <li key={c.label}>

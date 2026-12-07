@@ -131,8 +131,8 @@ function CardTop({ icon, code }: { icon: string; code: string }) {
 
 // Syntax-highlighted sample: plain strings keep their exact whitespace inside <pre>.
 const CODE: (string | [cls: string, text: string])[] = [
-  ['k', 'from'], ' meridian ', ['k', 'import'], ' Agent, rlmf\n\nagent = Agent.', ['f', 'train'],
-  '(\n    base=', ['s', '"meridian-quant"'], ',\n    data=lake.', ['f', 'load'], '(', ['s', '"your_tick_db"'],
+  ['k', 'from'], ' inexai ', ['k', 'import'], ' Agent, rlmf\n\nagent = Agent.', ['f', 'train'],
+  '(\n    base=', ['s', '"inexai-quant"'], ',\n    data=lake.', ['f', 'load'], '(', ['s', '"your_tick_db"'],
   '),\n    tools=[backtest, oms, risk_engine],\n    reward=', ['f', 'rlmf'], '(sharpe_oos=', ['n', '1.0'],
   ', mdd=', ['n', '0.5'], ',\n                lookahead=', ['f', 'float'], '(', ['s', '"-inf"'], ')),\n)\nagent.',
   ['f', 'deploy'], '(target=', ['s', '"on-prem"'], ')  ', ['c', '# no egress'],

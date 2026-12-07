@@ -266,7 +266,7 @@ export default function AgentConsole() {
       <div className="console__foot" aria-hidden="true">
         <span>
           <i className="dot" />
-          meridian-quant · on-prem instance
+          inexai-quant · on-prem instance
         </span>
         <Clock />
       </div>

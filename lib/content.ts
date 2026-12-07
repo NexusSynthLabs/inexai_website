@@ -2,11 +2,12 @@
 // NOTE: every figure below is a placeholder — replace with real numbers before launch.
 
 export const BRAND = {
-  name: 'Meridian',
+  name: 'INEXAI',
+  company: 'Nexus Synth Labs, Inc.',
   tag: 'QUANT AGENTS',
-  title: 'Meridian — Vertical AI Agents for Quantitative Trading',
+  title: 'INEXAI — Vertical AI Agents for Quantitative Trading',
   description:
-    'Meridian trains vertical AI agents for hedge funds, asset managers and proprietary trading firms — across alpha research, strategy engineering, execution and risk. Deployed on-premise, with every step verifiable, auditable and reproducible.',
+    'INEXAI trains vertical AI agents for hedge funds, asset managers and proprietary trading firms — across alpha research, strategy engineering, execution and risk. Deployed on-premise, with every step verifiable, auditable and reproducible.',
   ogDescription:
     'Trading agents that understand markets: alpha research, strategy engineering, smart execution and risk control — trained by the market, deployed inside your walls.',
 };
@@ -109,7 +110,7 @@ export const KPIS = [
 ];
 
 export const BENCH = {
-  series: ['Meridian Agent', 'General LLM (best baseline)'] as const,
+  series: ['INEXAI Agent', 'General LLM (best baseline)'] as const,
   rows: [
     { label: 'Research task completion', cat: 'Research task completion', ours: 87, base: 52 },
     { label: 'Look-ahead avoidance', cat: 'Look-ahead avoidance', ours: 99, base: 61 },
@@ -209,7 +210,7 @@ export const STEPS = [
   {
     time: 'WEEKS 4–8',
     title: 'Custom training',
-    body: 'Fine-tune on your data and investment logic, with sign-off on both MERIDIAN-Bench and your own private test cases.',
+    body: 'Fine-tune on your data and investment logic, with sign-off on both INEXAI-Bench and your own private test cases.',
   },
   {
     time: 'ONGOING',
@@ -247,9 +248,10 @@ export const POSTS = [
 ];
 
 export const CONTACTS = [
-  { label: 'Partnerships', value: 'bd@example.com', href: 'mailto:bd@example.com' },
-  { label: 'Careers', value: 'careers@example.com', href: 'mailto:careers@example.com' },
-  { label: 'Offices', value: 'Shanghai · Beijing · Singapore' },
+  { label: 'Company', value: 'Nexus Synth Labs, Inc.' },
+  { label: 'Email', value: 'r.rehan@inexai.io', href: 'mailto:r.rehan@inexai.io' },
+  { label: 'Phone', value: '+1 (319) 441-0787', href: 'tel:+13194410787' },
+  { label: 'Address', value: '6701 Sands Point Drive, Apt 40, Houston, TX 77074, US' },
 ];
 
 export const FORM_OPTIONS = {
@@ -288,7 +290,7 @@ export const FOOTER_COLS = [
     links: [
       { label: 'Training stack', href: '/#training' },
       { label: 'RLMF', href: '/#training' },
-      { label: 'MERIDIAN-Bench', href: '/#bench' },
+      { label: 'INEXAI-Bench', href: '/#bench' },
       { label: 'Security & deployment', href: '/#security' },
     ],
   },

@@ -1,4 +1,4 @@
-# Meridian — marketing site (Next.js)
+# INEXAI — marketing site (Next.js)
 
 Next.js 16 (App Router) + React 19 + TypeScript. No UI libraries, no web fonts, no CDN — the only
 runtime dependencies are `next`, `react` and `react-dom`. Requires Node.js 20.9 or newer.
@@ -23,16 +23,19 @@ npm run start    # serve the build on http://localhost:5179
 
 ## Before launch
 
-- Every number on the page is a placeholder (stats, MERIDIAN-Bench scores, KPIs, console results). Replace or remove them.
+- Every number on the page is a placeholder (stats, INEXAI-Bench scores, KPIs, console results). Replace or remove them.
 - The demo form only validates in the browser and sends nothing — see the TODO in `components/DemoForm.tsx`
   (add a Route Handler such as `app/api/demo-request/route.ts` or a Server Action).
-- Contact emails (example.com), office list, research links and Privacy/Terms links are placeholders.
+- Contact details (company, email, phone, address) live in `CONTACTS` in `lib/content.ts`. Research links and
+  Privacy/Terms links are still placeholders.
 - Hosting on a server in mainland China requires an ICP filing (see the comment in `components/Footer.tsx`).
 
 ## Renaming the brand
 
-The placeholder name is **Meridian**. Replace `Meridian`, `MERIDIAN` and `meridian` across `lib/`, `components/`
-and `app/` (the name in `lib/content.ts` drives the header, footer, metadata and footer wordmark).
+The brand name is **INEXAI** (code-style identifiers in the demo snippets use lowercase `inexai`). The legal company
+name, Nexus Synth Labs, Inc., is set as `BRAND.company` and shown in the footer copyright. To change the brand, replace
+`INEXAI` and `inexai` across `lib/`, `components/` and `app/` (the name in `lib/content.ts` drives the header,
+footer, metadata and footer wordmark).
 
 ## Static hosting
 
